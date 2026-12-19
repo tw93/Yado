@@ -10,7 +10,7 @@ Yado 是付費 App，每一份購買都用在後續的開發和更新上，這�
 
 | 系統需求 | 下載 | 使用指南 |
 | --- | --- | --- |
-| macOS 14 或更新版本，Apple 晶片和 Intel 都可以，手機需要 iPhone | [yado.house](https://yado.house/tw/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [說明](https://yado.house/tw/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
+| macOS 14 或更新版本，Apple 晶片和 Intel 都可以，手機需要 iPhone | [yado.house](https://yado.house/tw/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) | [說明](https://yado.house/tw/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) |
 
 Yado 由 [Tw93](https://github.com/tw93) 開發和維護，用傳輸線連，配對過之後在同一個 Wi-Fi 下也能連，不用越獄，也不用登入 Apple 帳號。Mac 端核心功能無需在手機上安裝 App；搭配免費的 [**Yado: iPhone Companion for Mac**](https://apps.apple.com/app/id6835864021) 配套 App，還能開啟離開時鎖定 Mac、用 iPhone 解鎖、簡報遙控（含 iOS 控制中心按鈕與 Siri／Spotlight 捷徑）、傳送到 iPhone，以及圖庫內照片清理。
 
@@ -31,29 +31,29 @@ Yado 由 [Tw93](https://github.com/tw93) 開發和維護，用傳輸線連，配
 2. 用傳輸線連上 iPhone，解鎖後在手機上點「信任」，之後想用 Wi-Fi 連，在**概覽**點開**連線方式**（或選單列 **iPhone** 選單）開啟**無線連線**。
 3. 每個會更動手機的操作在購買前都能免費用兩次，查看、掃描、本機備份、離開時鎖定 Mac、用 iPhone 解鎖與簡報遙控一直免費；買好後可在付款完成頁一鍵點「在 Yado 裡啟用」，或按 `⇧⌘L`（或在設定 > 一般點「啟用 Yado」）貼上 Dodo Payments 郵件裡的授權碼。
 
-[部落格文章](https://yado.house/tw/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [更新紀錄](https://yado.house/tw/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
+[部落格文章](https://yado.house/tw/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) · [更新紀錄](https://yado.house/tw/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
 
-**免費瀏覽器小工具**：[yado.house/tw/tools](https://yado.house/tw/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)（HEIC 轉 JPG、MOV 轉 MP4、照片中繼資料與 EXIF 定位清除、VCF 轉 CSV、iCloud 空間計算機）。
+**免費瀏覽器小工具**：[yado.house/tw/tools](https://yado.house/tw/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)（HEIC 轉 JPG、MOV 轉 MP4、照片中繼資料與 EXIF 定位清除、VCF 轉 CSV、iCloud 空間計算機）。
 
 **Chrome 擴充功能**：[Yado 照片透視鏡](https://chromewebstore.google.com/detail/yado-photo-lens/ggopopabiabgakhaffjiamjidnkmmidl?hl=zh-TW) 在側邊欄裡檢視照片 EXIF、移除 GPS 定位、為 iPhone 螢幕截圖加外框，轉換 HEIC 和原況照片，[Yado 傳送到 iPhone](https://chromewebstore.google.com/detail/yado-send-to-iphone/pfejcmeaeencnpjhmchammcggiffnjpn?hl=zh-TW) 把網頁、文字或 Wi-Fi 產生本機 QR 碼，iPhone 相機一掃就打開。
 
 ### 推薦閱讀
 
-- [在 Mac 上管理 iPhone，內建工具和愛思助手怎麼選](https://yado.house/tw/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [iMazing 替代品怎麼選，Mac 上按要做的事來比](https://yado.house/tw/blog/imazing-alternative?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [如何刪除 iPhone 重複照片，先用照片 App 合併](https://yado.house/tw/blog/delete-duplicate-photos-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [如何在 Mac 查看 iPhone 備份，匯出訊息和聯絡人](https://yado.house/tw/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [iPhone 照片存到外接硬碟，怎麼做才不佔 Mac 空間](https://yado.house/tw/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [iPhone 主畫面怎麼整理，按名稱排、分資料夾、常用放第一頁](https://yado.house/tw/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [帶著 iPhone 離開時自動鎖定 Mac](https://yado.house/tw/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [在 Mac 上檢測 USB-C 傳輸線是不是真 100W/240W，以及為什麼集線器會拖慢 iPhone](https://yado.house/tw/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [在 Mac 上把 iPhone 的 MOV 影片轉成 MP4，無損換殼和轉碼怎麼選](https://yado.house/tw/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
+- [在 Mac 上管理 iPhone，內建工具和愛思助手怎麼選](https://yado.house/tw/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [iMazing 替代品怎麼選，Mac 上按要做的事來比](https://yado.house/tw/blog/imazing-alternative?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [如何刪除 iPhone 重複照片，先用照片 App 合併](https://yado.house/tw/blog/delete-duplicate-photos-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [如何在 Mac 查看 iPhone 備份，匯出訊息和聯絡人](https://yado.house/tw/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [iPhone 照片存到外接硬碟，怎麼做才不佔 Mac 空間](https://yado.house/tw/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [iPhone 主畫面怎麼整理，按名稱排、分資料夾、常用放第一頁](https://yado.house/tw/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [帶著 iPhone 離開時自動鎖定 Mac](https://yado.house/tw/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [在 Mac 上檢測 USB-C 傳輸線是不是真 100W/240W，以及為什麼集線器會拖慢 iPhone](https://yado.house/tw/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [在 Mac 上把 iPhone 的 MOV 影片轉成 MP4，無損換殼和轉碼怎麼選](https://yado.house/tw/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
 
 ## 意見回饋
 
-- [回報問題](https://github.com/tw93/Yado-App/issues/new?template=bug.yml)
-- [提功能建議](https://github.com/tw93/Yado-App/issues/new?template=feature_request.yml)
-- [提問或參與討論](https://github.com/tw93/Yado-App/discussions)
+- [回報問題](https://github.com/tw93/Yado/issues/new?template=bug.yml)
+- [提功能建議](https://github.com/tw93/Yado/issues/new?template=feature_request.yml)
+- [提問或參與討論](https://github.com/tw93/Yado/discussions)
 
 Issue 和討論都是公開的，購買、啟用和退款的問題寫信到 [hi@yado.house](mailto:hi@yado.house)，安全問題走[私下回報管道](.github/SECURITY.md)。
 
@@ -73,7 +73,7 @@ Issue 和討論都是公開的，購買、啟用和退款的問題寫信到 [hi@
 
 ### 會連網嗎，會上傳什麼？
 
-照片、檔案和備份都不會離開這台 Mac，連網只用來下載 App 分類表、iOS 版本清單、按需下載可選的本機模型與描述檔清單、當照片地名文字與介面語言不同且離線表未收錄時僅憑座標經 Apple `CLGeocoder` 補全城市名、核對授權與檢查更新（無使用分析，亦無當機報告上傳），手機裡裝了哪些 App 不會上傳，詳細內容請見[隱私權說明](https://yado.house/tw/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)。
+照片、檔案和備份都不會離開這台 Mac，連網只用來下載 App 分類表、iOS 版本清單、按需下載可選的本機模型與描述檔清單、當照片地名文字與介面語言不同且離線表未收錄時僅憑座標經 Apple `CLGeocoder` 補全城市名、核對授權與檢查更新（無使用分析，亦無當機報告上傳），手機裡裝了哪些 App 不會上傳，詳細內容請見[隱私權說明](https://yado.house/tw/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)。
 
 ### 授權碼在哪，換新 Mac 怎麼辦？
 

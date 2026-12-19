@@ -10,7 +10,7 @@ Yado es una app de pago, y cada compra financia su desarrollo y sus actualizacio
 
 | Requisitos | Descarga | Guía de uso |
 | --- | --- | --- |
-| macOS 14 o posterior, chip de Apple o Intel, y un iPhone | [yado.house](https://yado.house/es/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) | [Ayuda](https://yado.house/es/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) |
+| macOS 14 o posterior, chip de Apple o Intel, y un iPhone | [yado.house](https://yado.house/es/?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) | [Ayuda](https://yado.house/es/help?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) |
 
 Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o, una vez emparejado, por la misma red Wi-Fi. No hace falta jailbreak ni iniciar sesión con una cuenta de Apple. Las funciones principales en Mac funcionan sin ninguna app en el iPhone, mientras que la app complementaria gratuita [**Yado: iPhone Companion for Mac**](https://apps.apple.com/app/id6835864021) activa Bloquear al alejarte, Desbloquear con iPhone, Mando de presentación (con controles del Centro de control de iOS y atajos de Siri/Spotlight), Enviar al iPhone y la limpieza en la fototeca.
 
@@ -31,29 +31,29 @@ Yado lo crea y mantiene [Tw93](https://github.com/tw93), y funciona por cable o,
 2. Conecta el iPhone con un cable, desbloquéalo y toca Confiar. Para conectarte después por Wi-Fi, abre **Conexión** en **Resumen** (o el menú **iPhone** de la barra de menús) y activa **Conectar por Wi-Fi**.
 3. Cada acción que modifica el teléfono funciona dos veces gratis antes de comprar, mientras que navegar, analizar, copias locales, Bloquear al alejarte, Desbloquear con iPhone y Mando siguen siendo gratis. Tras comprar, pulsa **Activar en Yado** en la página de compra o pulsa `⇧⌘L` (o Ajustes > General > **Activar Yado**) y pega la clave de Dodo Payments.
 
-[Blog](https://yado.house/es/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) · [Versiones](https://yado.house/es/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
+[Blog](https://yado.house/es/blog?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) · [Versiones](https://yado.house/es/releases?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
 
-**Herramientas gratuitas en el navegador**: [yado.house/es/tools](https://yado.house/es/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme) (HEIC a JPG, MOV a MP4, metadatos de foto y eliminación de ubicación EXIF, VCF a CSV, calculadora de almacenamiento de iCloud).
+**Herramientas gratuitas en el navegador**: [yado.house/es/tools](https://yado.house/es/tools?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme) (HEIC a JPG, MOV a MP4, metadatos de foto y eliminación de ubicación EXIF, VCF a CSV, calculadora de almacenamiento de iCloud).
 
 **Extensiones de Chrome**: [Yado Photo Lens](https://chromewebstore.google.com/detail/yado-photo-lens/ggopopabiabgakhaffjiamjidnkmmidl?hl=es) lee EXIF, quita el GPS, enmarca capturas de iPhone y convierte HEIC o Live Photos en el panel lateral, y [Yado Enviar al iPhone](https://chromewebstore.google.com/detail/yado-send-to-iphone/pfejcmeaeencnpjhmchammcggiffnjpn?hl=es) envía una web, un texto o una red Wi-Fi al iPhone con un QR local.
 
 ### Guías seleccionadas
 
-- [Gestores de iPhone para Mac y alternativas a iTunes](https://yado.house/es/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): qué hacen el Finder, Fotos y Captura de Imagen, y cuándo ayuda otra app.
-- [Alternativas a iMazing para Mac: qué comparar antes de cambiar](https://yado.house/es/blog/imazing-alternative?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme)
-- [Cómo eliminar fotos duplicadas del iPhone](https://yado.house/es/blog/delete-duplicate-photos-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): empieza por la app Fotos y sigue desde el Mac.
-- [Copia del iPhone en el Mac: cómo verla y extraer mensajes](https://yado.house/es/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): leer y exportar mensajes y contactos.
-- [Fotos del iPhone a un disco duro externo desde el Mac](https://yado.house/es/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): sin llenar el Mac.
-- [Cómo organizar la pantalla de inicio del iPhone: orden, carpetas y apps más usadas](https://yado.house/es/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): por nombre, en carpetas o las más usadas primero.
-- [Cómo bloquear tu Mac automáticamente cuando te alejas con el iPhone](https://yado.house/es/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): bloqueo por Bluetooth LE enlazado por cable, respetando videollamadas y apps que mantienen el Mac despierto.
-- [Cómo comprobar en Mac si un cable USB-C es de 60W, 100W o 240W](https://yado.house/es/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): leer la potencia E-Marker y ver por qué un hub USB frena las transferencias del iPhone.
-- [Cómo convertir vídeos MOV del iPhone a MP4 en Mac sin perder calidad](https://yado.house/es/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme): remux sin pérdida o transcodificación H.264 en local en el Mac.
+- [Gestores de iPhone para Mac y alternativas a iTunes](https://yado.house/es/blog/manage-iphone-from-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): qué hacen el Finder, Fotos y Captura de Imagen, y cuándo ayuda otra app.
+- [Alternativas a iMazing para Mac: qué comparar antes de cambiar](https://yado.house/es/blog/imazing-alternative?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme)
+- [Cómo eliminar fotos duplicadas del iPhone](https://yado.house/es/blog/delete-duplicate-photos-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): empieza por la app Fotos y sigue desde el Mac.
+- [Copia del iPhone en el Mac: cómo verla y extraer mensajes](https://yado.house/es/blog/view-iphone-backup-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): leer y exportar mensajes y contactos.
+- [Fotos del iPhone a un disco duro externo desde el Mac](https://yado.house/es/blog/move-photos-iphone-to-external-drive?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): sin llenar el Mac.
+- [Cómo organizar la pantalla de inicio del iPhone: orden, carpetas y apps más usadas](https://yado.house/es/blog/organize-iphone-home-screen?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): por nombre, en carpetas o las más usadas primero.
+- [Cómo bloquear tu Mac automáticamente cuando te alejas con el iPhone](https://yado.house/es/blog/lock-mac-when-walk-away-iphone?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): bloqueo por Bluetooth LE enlazado por cable, respetando videollamadas y apps que mantienen el Mac despierto.
+- [Cómo comprobar en Mac si un cable USB-C es de 60W, 100W o 240W](https://yado.house/es/blog/check-usb-c-cable-wattage-emarker-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): leer la potencia E-Marker y ver por qué un hub USB frena las transferencias del iPhone.
+- [Cómo convertir vídeos MOV del iPhone a MP4 en Mac sin perder calidad](https://yado.house/es/blog/convert-iphone-mov-to-mp4-mac?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme): remux sin pérdida o transcodificación H.264 en local en el Mac.
 
 ## Comentarios
 
-- [Informar de un error](https://github.com/tw93/Yado-App/issues/new?template=bug.yml)
-- [Sugerir una función](https://github.com/tw93/Yado-App/issues/new?template=feature_request.yml)
-- [Hacer una pregunta o unirte a una conversación](https://github.com/tw93/Yado-App/discussions)
+- [Informar de un error](https://github.com/tw93/Yado/issues/new?template=bug.yml)
+- [Sugerir una función](https://github.com/tw93/Yado/issues/new?template=feature_request.yml)
+- [Hacer una pregunta o unirte a una conversación](https://github.com/tw93/Yado/discussions)
 
 Las incidencias y las conversaciones son públicas. Para dudas sobre compra, activación o reembolso, escribe a [hi@yado.house](mailto:hi@yado.house). Envía los avisos de seguridad por el [canal privado](.github/SECURITY.md).
 
@@ -73,7 +73,7 @@ Una foto borrada va a Eliminado recientemente en el iPhone, donde se puede recup
 
 ### ¿Yado se conecta a internet? ¿Qué envía?
 
-Las fotos, los archivos y las copias nunca salen de tu Mac. Yado solo se conecta para descargar la lista de categorías de apps, la lista de versiones de iOS de Apple, modelos locales opcionales y la lista de perfiles cuando los pides, traducir por coordenadas vía `CLGeocoder` de Apple el nombre de una ciudad en otro alfabeto que falte en la tabla local, comprobar tu licencia y buscar actualizaciones. No hay analítica ni informes de fallos. Las apps de tu iPhone nunca se envían. Los detalles están en las [notas de privacidad](https://yado.house/es/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-app-readme).
+Las fotos, los archivos y las copias nunca salen de tu Mac. Yado solo se conecta para descargar la lista de categorías de apps, la lista de versiones de iOS de Apple, modelos locales opcionales y la lista de perfiles cuando los pides, traducir por coordenadas vía `CLGeocoder` de Apple el nombre de una ciudad en otro alfabeto que falte en la tabla local, comprobar tu licencia y buscar actualizaciones. No hay analítica ni informes de fallos. Las apps de tu iPhone nunca se envían. Los detalles están en las [notas de privacidad](https://yado.house/es/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=yado-readme).
 
 ### ¿Dónde está mi clave de licencia y cómo la llevo a un Mac nuevo?
 
